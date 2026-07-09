@@ -1,0 +1,2 @@
+# C-grinding
+This repo consists of all the codes/projects i used to learn OOPs in C++
