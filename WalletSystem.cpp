@@ -1,4 +1,5 @@
 //Wallet system
+//this project aims to make Wallet system
 
 #include<iostream>
 #include<string>
